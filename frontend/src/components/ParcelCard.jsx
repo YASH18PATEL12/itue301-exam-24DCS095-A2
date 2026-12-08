@@ -1,0 +1,5 @@
+import{MapPin,Weight,ArrowUpRight}from'lucide-react';
+const colors={booked:'blue','in-transit':'orange','out-for-delivery':'purple',delivered:'green',cancelled:'grey'};
+export default function ParcelCard({trackingId,destinationCity,weightKg,serviceType,status,charge,onCancel,originHubId}){
+ return <article className="parcelCard"><div className="parcelTop"><div className="tracking"><span className="parcelIcon">📦</span><div><small>TRACKING ID</small><strong>{trackingId}</strong></div></div><span className={'status '+(colors[status]||'grey')}>{status}</span></div><div className="parcelDestination"><small>DELIVERING TO</small><h3>{destinationCity}</h3><span><MapPin size={14}/> {originHubId?.name||'Origin hub'} {serviceType==='express'&&<b className="express">EXPRESS</b>}</span></div><div className="parcelBottom"><span><Weight size={15}/> {weightKg} kg</span><strong>₹{charge}</strong>{status==='booked'&&<button className="cancelBtn" onClick={()=>onCancel?.(trackingId)}>Cancel</button>}</div></article>
+}

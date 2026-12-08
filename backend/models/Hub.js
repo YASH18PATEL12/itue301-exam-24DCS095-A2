@@ -1,0 +1,8 @@
+const mongoose = require('mongoose');
+const hubSchema = new mongoose.Schema({
+  name:{type:String,required:true},
+  city:{type:String,required:true},
+  pincode:{type:String,required:true,match:/^[0-9]{6}$/},
+  isOperational:{type:Boolean,default:true}
+},{timestamps:true});
+module.exports = mongoose.model('Hub',hubSchema);
