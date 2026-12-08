@@ -255,3 +255,119 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{
   .bookingFields{grid-template-columns:1fr;gap:0}
   .pricePanelPremium{padding:23px}
 }
+
+
+/* SwiftParcel new signature palette: deep teal, citrus lime and warm ivory */
+:root{
+  --sp-navy:#123c3a;
+  --sp-navy-deep:#0b2928;
+  --sp-navy-soft:#205653;
+  --sp-orange:#b7df58;
+  --sp-orange-dark:#8eae35;
+  --sp-ink:#193735;
+  --sp-muted:#718783;
+  --sp-line:#e1e9df;
+  --sp-canvas:#f4f6ed;
+  --sp-card:#fffefa;
+  background:var(--sp-canvas);
+  color:var(--sp-ink);
+}
+body{
+  background:
+    radial-gradient(ellipse at 8% 0%,rgba(183,223,88,.15),transparent 30rem),
+    var(--sp-canvas);
+  color:var(--sp-ink);
+}
+::selection{background:rgba(183,223,88,.45);color:var(--sp-navy-deep)}
+.topbar{
+  background:rgba(18,60,58,.98);
+  border-bottom:1px solid rgba(255,255,255,.1);
+  box-shadow:0 7px 25px rgba(11,41,40,.12);
+}
+.brand{color:#fff}
+.brand>span:last-child{color:var(--sp-orange)}
+.brandIcon{
+  color:var(--sp-navy-deep);
+  background:linear-gradient(145deg,#d4f28c,#a9d746);
+  box-shadow:0 7px 18px rgba(0,0,0,.18);
+}
+.topbar nav a{color:#c1d2ca}
+.topbar nav a.active,.topbar nav a:hover{
+  color:#f5f8ed;background:rgba(255,255,255,.12);
+}
+.topbar nav a.active svg{color:var(--sp-orange)}
+.userName{color:#f3f7ed}
+.iconBtn{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.14);color:#e8f0e7}
+.iconBtn:hover{background:rgba(255,255,255,.19);color:#fff}
+.liveDot{background:#e5f3c9;color:#41601d}
+.pageHead h1,.dashWelcome h1{color:var(--sp-navy)}
+.eyebrow,.formEyebrow{color:#789b2d}
+.headIcon{background:#e8efda;border-color:#dce7c8;color:var(--sp-navy)}
+.primaryBtn{
+  color:#18312a;
+  background:linear-gradient(135deg,#d0ef83,#a9d746);
+  box-shadow:0 8px 18px rgba(142,174,53,.23);
+}
+.primaryBtn:hover{
+  color:#132c26;
+  background:linear-gradient(135deg,#dcf49c,#b7df58);
+  box-shadow:0 11px 23px rgba(142,174,53,.3);
+}
+.authWrap{background:#fffefa;border-color:#e3e9dc}
+.authVisual{
+  background:
+    radial-gradient(circle at 82% 18%,rgba(183,223,88,.2),transparent 19rem),
+    linear-gradient(145deg,#205653 0%,#123c3a 52%,#0b2928 100%);
+}
+.authVisual h1 em{color:#c8ed79}
+.visualBadge{color:#d4f28c}
+.authForm h2{color:var(--sp-navy)}
+.authForm input:focus,.bookingForm input:focus,.bookingForm select:focus{
+  border-color:#a9d746;box-shadow:0 0 0 4px rgba(183,223,88,.2);
+}
+.switchAuth button{color:#789b2d}
+.bookingTitleIcon{background:#e8efda;color:var(--sp-navy)}
+.bookingSectionLabel svg,.serviceChoiceNote svg{color:#789b2d}
+.bookingFormPremium input:focus,.bookingFormPremium select:focus{
+  border-color:#a9d746;box-shadow:0 0 0 4px rgba(183,223,88,.18);
+}
+.serviceChoiceNote{background:#f3f6e9;border-color:#e2e9d5;color:#526b5f}
+.pricePanel,.dashFeature{
+  background:
+    radial-gradient(circle at 90% 0%,rgba(183,223,88,.17),transparent 18rem),
+    linear-gradient(135deg,#205653,#0b2928);
+}
+.pricePanel{border-color:rgba(255,255,255,.1)}
+.priceIcon{background:rgba(183,223,88,.16);color:#d0ef83}
+.priceTotal strong{color:#d0ef83}
+.priceAssurance svg{color:#c8ed79}
+.dashStat,.statBox,.panel,.bookingForm,.dashRecent,.trackResult,.parcelCard{
+  background:var(--sp-card);
+  border-color:var(--sp-line);
+}
+.dashStat strong,.dashSectionHead h2,.bookingForm h2,.panel h2,
+.listToolbar h2,.trackSummary h2,.trackHint h3{color:var(--sp-navy)}
+.dashStatIcon.peach{background:#eff5dd;color:#789b2d}
+.dashFeature{border-color:rgba(255,255,255,.12)}
+.featureTag{color:#d2ee8a}
+.featureLink,.dashSectionHead>a,.recentRow>a{color:#c8ed79}
+.featureLink:hover,.dashSectionHead>a:hover{color:#e1f6b2}
+.featureArt{color:#d2ee8a;border-color:rgba(210,238,138,.3);background:rgba(210,238,138,.06)}
+.recentPackage>span{background:#edf2e4;color:var(--sp-navy)}
+.recentRow:hover{background:#f5f7ef}
+.trackSearch:focus-within{border-color:#a9d746;box-shadow:0 0 0 4px rgba(183,223,88,.16)}
+.trackHint>svg{color:var(--sp-navy-soft)}
+.progressStep.done{color:#527a2b}
+.progressStep.done>span:first-child{background:#eaf3d9}
+.timeline{border-left-color:#dce7d5}
+.timelineDot.current{background:#edf5dc;color:#668c2e}
+.parcelCard:hover{border-color:#cbdcb3}
+.status.orange{background:#f0f5df;color:#66852c}
+.status.blue{background:#e7f0ec;color:#356e67}
+footer{background:#fffefa;border-top-color:var(--sp-line);color:#788b80}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid rgba(183,223,88,.55);outline-offset:2px;
+}
+@media(max-width:800px){
+  .topbar{background:#123c3a}
+}
